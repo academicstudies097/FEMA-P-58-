@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Bu depoyu kullanırsanız lütfen aşağıdaki biçimde atıf yapınız."
+title: "Ahşap mobilya ve iç mekân bölmelerinin sismik davranışı: analiz kodu ve verileri"
+type: software
+authors:
+  - family-names: "Polat"
+    given-names: "Ayşan Ilgın"
+    orcid: "https://orcid.org/0000-0001-7856-9473"
+    affiliation: "Antalya Bilim Üniversitesi"
+version: "1.0.0"
+license: MIT
+keywords:
+  - FEMA P-58
+  - nonstructural components
+  - wooden furniture
+  - overturning fragility
+  - Monte Carlo
+preferred-citation:
+  type: article
+  title: "Ahşap mobilya ve iç mekân bölmelerinin sismik davranışı: FEMA P-58 ve Monte Carlo benzetimiyle hasar ve onarım tahmini"
+  authors:
+    - family-names: "Polat"
+      given-names: "Ayşan Ilgın"
+  journal: "Mobilya ve Ahşap Malzeme Araştırmaları Dergisi"

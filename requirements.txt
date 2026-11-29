@@ -1,0 +1,6 @@
+# Analizde kullanılan sürümleri sabitlemek için kodu çalıştırdığınız ortamda
+# "pip freeze > requirements.txt" komutuyla bu dosyayı yeniden üretiniz.
+numpy
+scipy
+pandas
+matplotlib
